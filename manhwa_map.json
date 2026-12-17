@@ -525,5 +525,22 @@
     ],
     "year": "",
     "cover_url": "https://mangabox.ir/uploads/covers/cover_ad61e437e0f3ad11.webp"
+  },
+  "true-beauty": {
+    "slug": "true-beauty",
+    "id": "56",
+    "en": "True Beauty",
+    "fa": "زیبایی حقیقی",
+    "rating": "۷.۰",
+    "status": "پایان یافته",
+    "genres": [
+      "اکشن",
+      "فانتزی",
+      "عاشقانه",
+      "درام",
+      "کمدی"
+    ],
+    "year": "",
+    "cover_url": "https://mangabox.ir/uploads/covers/cover_25d67389d24e31c1.webp"
   }
 }
